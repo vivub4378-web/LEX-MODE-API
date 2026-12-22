@@ -1,0 +1,12 @@
+
+{
+  "name": "lex-mode-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo Build complete"
+  },
+  "dependencies": {
+    "firebase-admin": "^13.5.0"
+  }
+}
